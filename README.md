@@ -20,7 +20,7 @@ PHP 8 · Laravel 10/11 · MySQL · REST APIs · Firestore · Firebase Cloud Mess
 
 ## About this account
 
-Most of my production work sits in private client repositories, so the public repos here are older practice projects from 2022-2023. The work above is what I have shipped professionally, and I am glad to walk through any part of it.
+Most of my production work sits in private client repositories. Apart from the ride-hailing API above, the public repos here are older practice projects from 2022-2023. The work above is what I have shipped professionally, and I am glad to walk through any part of it.
 
 ## Contact
 
