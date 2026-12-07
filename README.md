@@ -4,6 +4,8 @@
 
 I work mostly in Laravel: REST APIs, payment integrations, background jobs, permissions, and the database work underneath all of it. Based in Giza, Egypt. Open to remote backend roles.
 
+My latest public project is [ride-hailing-api](https://github.com/MostafaHanafy753/ride-hailing-api): a Laravel API with driver matching by geographic range, zone-based pricing, a driver wallet and idempotent payment webhooks, covered by feature tests and CI.
+
 ## What I've shipped
 
 - **Payments.** Hosted payment gateway integration for a booking platform: checkout requests, transaction references, currency and error handling. Stripe and PayPal through Omnipay for an LMS. Payment logic lives in a Services layer, not in controllers.
